@@ -1,0 +1,4 @@
+(fp_lib_table
+	(version 7)
+	(lib (name "angyalka") (type "KiCad") (uri "${KIPRJMOD}/../hw_angyalka/angyalka.pretty") (options "") (descr ""))
+)
